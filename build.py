@@ -18,7 +18,8 @@ e = html.escape
 def fmt(t):
     """Escape, then turn **text** into <strong>text</strong>."""
     import re
-    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", e(t))
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", e(t))
+    return re.sub(r"__(.+?)__", r"<u>\1</u>", t)   # __text__ = underline
 
 
 def bars_html(b):
@@ -104,7 +105,7 @@ def screen_html(i, total, s, wid):
     if s.get("quad"):
         out.append('<div class="quad">' + "".join(f'<div class="cell"><p class="cell-h">{e(a)}</p><p>{e(b)}</p></div>' for a, b in s["quad"]) + "</div>")
     if s.get("list"):
-        out.append('<dl class="items">' + "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in s["list"]) + "</dl>")
+        out.append('<dl class="items">' + "".join(f"<div><dt>{e(a)}</dt><dd>{fmt(b)}</dd></div>" for a, b in s["list"]) + "</dl>")
     for p in s.get("after", []):
         out.append(f"<p>{fmt(p)}</p>")
     if link and s.get("link_last"):
@@ -156,12 +157,13 @@ def tables_screen(w):
 
 
 def week_body(w, latest):
-    screens = w["screens"][:1] + ([tables_screen(w)] if w.get("tables") else []) + w["screens"][1:]
+    seat = w.get("seating") or (tables_screen(w) if w.get("tables") else None)   # "seating" = a custom seating screen for weeks without numbered tables
+    screens = w["screens"][:1] + ([seat] if seat else []) + w["screens"][1:]
     total = len(screens) + (1 if latest else 0)
     eyebrow = "This week" if latest else "Past week"
     data = (f'<script id="focus-data" type="application/json">{json.dumps(w["secure"])}</script>' if latest and w.get("secure") else "")
     parts = [data + f'<div class="week" data-week="{e(w["date"])}">',
-             f'<p class="eyebrow">{eyebrow}</p><h1>{e(w["label"])}</h1>',
+             f'<p class="eyebrow">{eyebrow}</p><h1>{e(w.get("headline") or w["label"])}</h1>',
              f'<p class="meta">Read and complete by {e(site["confirm_by"])}</p>',
              f'<div class="progress" aria-hidden="true"><div class="bar"></div></div>',
              '<div class="screens">']

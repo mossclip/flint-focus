@@ -8,25 +8,53 @@
     {
       "title": "Welcome back",
       "paras": [
-        "Hope everyone had a restful break. This week: **evaluations**, your **spring schedule**, a call for **spring bulletin board ideas**, a **Resource Room** glow-up, **Door Knock #2**, and then everything you need to know about **closing**.",
+        "I hope everyone had a restful break. We're in the home stretch, and a lot is due soon. Here's what matters most this week:"
+      ],
+      "list": [
+        [
+          "Bulletin boards",
+          "Cleared, with the closing flyers up, by **Wednesday, December 2 at 8:30 PM**. The flyers are in the Resource Room now."
+        ],
+        [
+          "Door Knock #2",
+          "100% logged before Wednesday's meeting."
+        ],
+        [
+          "Spring schedule",
+          "Returning RAs, email yours by Friday, December 4 at 5 PM."
+        ],
+        [
+          "24-hour quiet hours",
+          "Start Tuesday, December 8 at 9 PM."
+        ],
+        [
+          "Evaluations",
+          "Meetings with James start Monday, December 7."
+        ],
+        [
+          "Spring bulletin board ideas",
+          "Due Friday, December 11 at 5 PM."
+        ]
+      ],
+      "after": [
         "Complete this Focus by 8:30 PM Wednesday. At the end you'll get a code to email to James."
       ],
       "check": {
-        "q": "What's the last big topic in this week's Focus?",
+        "q": "When do your bulletin boards need to be cleared, with the closing flyers up?",
         "options": [
-          "Spring RA training schedules",
-          "The holiday party menu and who brings what",
-          "Room selection for next year",
-          "Closing"
+          "Friday, December 4 at 5 PM",
+          "Wednesday, December 2 at 8:30 PM",
+          "Before the halls close on December 16",
+          "Monday, January 5, when you're back"
         ],
-        "answer": 3
+        "answer": 1
       }
     },
     {
       "title": "Evaluations for everyone",
       "paras": [
         "James will have **everyone's** evaluation written before break, whether you're returning in the spring or not.",
-        "Starting **Monday, December 7**, you'll meet with James to go over yours. Meetings will work around your exams."
+        "Starting **Monday, December 7**, you'll have a brief meeting with James to go over yours and ask questions. We'll work around your exams, of course."
       ],
       "check": {
         "q": "When do evaluation meetings start?",
@@ -156,17 +184,17 @@
       }
     },
     {
-      "title": "Closing: bulletin boards by Friday, 5 PM",
+      "title": "Closing: bulletin boards by Wednesday, 8:30 PM",
       "image": {
         "src": "assets/img/closing-flyers-2026-12.jpg",
         "alt": "A stack of Fall Closing 2026 flyers: residence halls close at 10 AM, December 16, 2026"
       },
       "paras": [
-        "By **Friday, December 4 at 5 PM**, every bulletin board on your floor should be cleared of all content and flyers, including titles and graphics. That means content boards and flyer boards, in corridors, lounges and public areas.",
+        "By **Wednesday, December 2 at 8:30 PM**, __every bulletin board on your floor should be cleared of all content and flyers, including titles and graphics.__ That means content boards and flyer boards, in corridors, lounges and public areas.",
         "The closing information goes on **one board per floor**. Co-RAs, please decide together which board is the most visible on your floor and use that one. Every other board stays bare.",
-        "The closing flyers are on the **big table in the Resource Room**, all in one stack. Each set is **five different pages**, so make sure you take one of each: one set of five per floor. James recommends picking them up tonight so your residents can learn about closing and start preparing now.",
+        "The closing flyers are on the **big table in the Resource Room**, all in one stack. Each set is **five different pages**, so make sure you take one of each: one set of five per floor. James recommends picking them up now so your residents can learn about closing and start preparing now.",
         "Backgrounds and borders can stay up for next semester, but only if they're in perfect shape. If they're faded, torn or wrinkled, they need to come down.",
-        "James will do rounds at **5 PM on Friday** to check."
+        "James will check these Wednesday evening."
       ],
       "check": {
         "q": "Your border is a little faded but otherwise fine. What do you do?",
@@ -217,6 +245,27 @@
             "answer": "9:00 PM"
           }
         ]
+      }
+    },
+    {
+      "title": "Closing: bookmark the Quiet Hours Report",
+      "paras": [
+        "If you haven't yet, open the Quiet Hours Report now and bookmark it on your phone."
+      ],
+      "link": {
+        "href": "https://forms.cloud.microsoft/r/jsNvdT00Qa",
+        "text": "Open the Quiet Hours Report"
+      },
+      "check": {
+        "q": "Did you bookmark the Quiet Hours Report on your phone?",
+        "options": [
+          "Yes, I bookmarked it",
+          "Not yet"
+        ],
+        "answer": 0,
+        "feedback": {
+          "1": "Please bookmark it now, then come back and choose yes."
+        }
       }
     },
     {
@@ -315,5 +364,26 @@
       "Keira",
       "Tristan"
     ]
-  ]
+  ],
+  "headline": "Welcome to the Home Stretch!",
+  "seating": {
+    "title": "Sit with your co-RAs this week",
+    "paras": [
+      "This week we're doing an activity together, so please sit with your **co-RAs**.",
+      "If your co-RA isn't at the meeting, you'll join another team for the night."
+    ],
+    "after": [
+      "Please come early and be ready to begin promptly at 8:30 PM."
+    ],
+    "check": {
+      "q": "Who do you sit with at this week's meeting?",
+      "options": [
+        "Your table from last week's meeting",
+        "Your co-RAs",
+        "Whoever arrives at the same time as you",
+        "Anyone, as long as there are four people"
+      ],
+      "answer": 1
+    }
+  }
 }
