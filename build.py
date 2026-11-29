@@ -38,6 +38,7 @@ def page(title, body, prefix="", current="", script=False, gate=None):
         return f'<a href="{prefix}{href}"{cur}>{label}</a>'
     js = (f'<script src="{prefix}assets/app.js?v={VER}" defer></script>'
           f'<script src="{prefix}assets/lookup.js?v={VER}" defer></script>') if script else ""
+    body = body.replace("__PREFIX__", prefix)
     return f"""<!doctype html>
 <html lang="en" class="locked">
 <head>
@@ -90,6 +91,8 @@ def screen_html(i, total, s, wid):
     out = [f'<section class="screen{theme}" id="s{i}" aria-labelledby="h{i}">',
            f'<p class="step">Step {i + 1} of {total}</p>',
            f'<h2 id="h{i}" tabindex="-1">{e(s["title"])}</h2>']
+    if s.get("image"):  # src is relative to the site root; page() swaps in the prefix
+        out.append(f'<figure class="photo"><img src="__PREFIX__{e(s["image"]["src"])}" alt="{e(s["image"].get("alt", ""))}" loading="lazy"></figure>')
     for p in s.get("paras", []):
         out.append(f"<p>{fmt(p)}</p>")
     if s.get("bars"):

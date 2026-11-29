@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-02",
+  "label": "December 2 Team Meeting",
+  "code": "Frosty Clipboard",
+  "excused": [],
+  "preview": "2026-12-02-draft-q7m4",
+  "screens": [
+    {
+      "title": "Welcome back",
+      "paras": [
+        "Hope everyone had a restful break. This week: **evaluations**, your **spring schedule**, a call for **spring bulletin board ideas**, a **Resource Room** glow-up, **Door Knock #2**, and then everything you need to know about **closing**.",
+        "Complete this Focus by 8:30 PM Wednesday. At the end you'll get a code to email to James."
+      ],
+      "check": {
+        "q": "What's the last big topic in this week's Focus?",
+        "options": [
+          "Spring RA training schedules",
+          "The holiday party menu and who brings what",
+          "Room selection for next year",
+          "Closing"
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "title": "Evaluations for everyone",
+      "paras": [
+        "James will have **everyone's** evaluation written before break, whether you're returning in the spring or not.",
+        "Starting **Monday, December 7**, you'll meet with James to go over yours. Meetings will work around your exams."
+      ],
+      "check": {
+        "q": "When do evaluation meetings start?",
+        "options": [
+          "Monday, December 7",
+          "Wednesday, December 2, at the team meeting",
+          "Not until January, after everyone is back",
+          "Only after finals end on December 15"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "title": "Returning in the spring? Send your schedule",
+      "paras": [
+        "If you're returning in the spring, please email James your **Spring 2027 class schedule** by **Friday, December 4 at 5 PM**. A screenshot is fine.",
+        "If you add, drop or change classes later, please email James an update."
+      ],
+      "check": {
+        "q": "Who needs to send James a spring schedule?",
+        "options": [
+          "Every RA, returning or not",
+          "Only RAs who changed their major this semester",
+          "Only RAs who are returning in the spring",
+          "Only new RAs who started this fall"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "title": "Spring bulletin boards: we want your ideas",
+      "paras": [
+        "The department won't be sending premade bulletin boards for the spring, so we're making our own.",
+        "Everybody, returning or not, please come up with a **bulletin board topic** and put together **printable content** for it, including extra graphics or nice touches. Email it to James by **Friday, December 11 at 5 PM**.",
+        "Your topic can be similar to what was on the boards this semester, or something you think is missing that would help residents.",
+        "For a strong starting point, check out Roompact's guide to bulletin board design. It covers the basics and links to dozens of amazing bulletin boards for inspiration."
+      ],
+      "check": {
+        "type": "pick",
+        "q": "When are bulletin board ideas due?",
+        "fields": [
+          {
+            "label": "Day",
+            "options": [
+              "Friday, December 4",
+              "Wednesday, December 9",
+              "Friday, December 11",
+              "Tuesday, December 15",
+              "Monday, January 5"
+            ],
+            "answer": "Friday, December 11"
+          },
+          {
+            "label": "Time",
+            "options": [
+              "9:00 AM",
+              "12:00 PM",
+              "5:00 PM",
+              "8:30 PM",
+              "11:59 PM"
+            ],
+            "answer": "5:00 PM"
+          }
+        ]
+      },
+      "link": {
+        "href": "https://blog.roompact.com/ra360/bulletin-board-design-and-ideas/",
+        "text": "Roompact: Bulletin Board Design and Ideas"
+      },
+      "link_last": true
+    },
+    {
+      "title": "Extreme Makeover: Resource Room Edition",
+      "image": {
+        "src": "assets/img/resource-room-2026-12.jpg",
+        "alt": "The Flint RA Resource Room after the cleanup: paper rolls on a rack, labeled shelves and bins, and an open floor"
+      },
+      "paras": [
+        "A hazmat and nuclear disposal team visited the Resource Room over the break. It isn't perfect, but it's a real improvement.",
+        "If you'd like to make it a social space too, maybe by pulling the table into the middle with chairs around it, that's fine with James, and he'd appreciate the initiative.",
+        "This is **your** room, so please use it. James only asks that people who aren't on our team not be invited in.",
+        "Seventeen people on the Flint team use the room, plus folks from other buildings. Please respect everybody by keeping it clean and tidy. If it becomes an issue, we'll take time after Wednesday team meetings to straighten up. Thank you, everybody!"
+      ],
+      "check": {
+        "q": "Who can you bring into the Resource Room?",
+        "options": [
+          "Any resident who needs art supplies",
+          "Friends, as long as they help clean up",
+          "Only members of our Flint team",
+          "Anyone, as long as you're there with them"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "title": "Door Knock #2: 100% by Wednesday",
+      "paras": [
+        "Reminder: **100%** of your Door Knock #2 logs are due **before the team meeting this Wednesday**.",
+        "Thank you to everyone who got the bulk of these logged before break, which was the expectation."
+      ],
+      "check": {
+        "q": "How much of Door Knock #2 should be logged before Wednesday's meeting?",
+        "options": [
+          "At least half of your residents",
+          "100%",
+          "Whatever you can manage before finals",
+          "Only residents who stayed over Thanksgiving"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "title": "Two reminders for your residents",
+      "paras": [
+        "**Self Check-Out:** remind residents to complete Self Check-Out on the Housing Portal when they leave for break. Anyone not coming back in the spring also returns their key in an express check-out envelope at the Main Desk.",
+        "**Lazybones** is the only moving company allowed on residence hall floors, and the resident has to escort them the whole time. Other storage companies stay outside or in the lobby. RAs can't act as go-betweens with Lazybones or any other company."
+      ],
+      "check": {
+        "q": "A storage company that isn't Lazybones asks to go up to a resident's floor. What's the answer?",
+        "options": [
+          "Sure, as long as you walk them up yourself",
+          "No. They stay outside or in the lobby",
+          "Yes, but only before 10 PM on weekdays",
+          "Yes, if the resident texts you about it first"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "title": "Closing: bulletin boards by Friday, 5 PM",
+      "paras": [
+        "By **Friday, December 4 at 5 PM**, take down all bulletin board content and put up the closing information. That means **every board**: content boards and flyer boards, in corridors, lounges and public areas.",
+        "Please also remove titles and graphics. If your background and border are in pristine condition, they can stay up. If they're faded, torn or wrinkled, they need to come down.",
+        "The closing flyers will be in your mailboxes so you can get them up right away. James will do rounds at **5 PM on Friday** to check."
+      ],
+      "check": {
+        "q": "Your border is a little faded but otherwise fine. What do you do?",
+        "options": [
+          "Leave it up, since it's mostly fine",
+          "Leave it up until January",
+          "Cover the faded part with a flyer",
+          "Take it down"
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "title": "Closing: 24-hour quiet hours",
+      "paras": [
+        "24-hour quiet hours start **Tuesday, December 8 at 9 PM** and run through **Tuesday, December 15 at 5 PM**. Please remind your residents.",
+        "When you address a 24-hour quiet hours issue, please fill out the **Flint Hall Quiet Hours Report**. It lets James meet with residents right away, without waiting for the conduct process. It takes about a minute.",
+        "Would you please bookmark it on your phone so it's handy when you need it?"
+      ],
+      "link": {
+        "href": "https://forms.cloud.microsoft/r/jsNvdT00Qa",
+        "text": "Open the Quiet Hours Report"
+      },
+      "link_last": true,
+      "check": {
+        "type": "pick",
+        "q": "When do 24-hour quiet hours begin?",
+        "fields": [
+          {
+            "label": "Day",
+            "options": [
+              "Monday, December 7",
+              "Tuesday, December 8",
+              "Wednesday, December 9",
+              "Thursday, December 10"
+            ],
+            "answer": "Tuesday, December 8"
+          },
+          {
+            "label": "Time",
+            "options": [
+              "5:00 PM",
+              "8:00 PM",
+              "9:00 PM",
+              "10:00 PM",
+              "Midnight"
+            ],
+            "answer": "9:00 PM"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Closing: Main Desk shifts",
+      "paras": [
+        "From **Wednesday, December 9** through **Wednesday, December 16**, Stu will be scheduling RAs to work the Main Desk.",
+        "These shifts aren't paid, but they're greatly needed and appreciated."
+      ],
+      "check": {
+        "q": "Who schedules the December desk shifts?",
+        "options": [
+          "James",
+          "Each RA picks their own",
+          "Stu",
+          "The RA on duty that night"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "title": "Closing: RA dismissal",
+      "paras": [
+        "James is hoping to dismiss everyone by **2 PM on Wednesday, December 16** at the latest, and sooner if we can.",
+        "To get a head start, we'll begin room checks of fully vacated rooms on **Tuesday, December 15 at 1 PM**. If we get the bulk of them done that day, Wednesday will be a piece of cake left in an unplugged fridge. More details are coming on what we'll look for during room checks.",
+        "At **7 AM on Wednesday, December 16**, you'll knock on the doors of any residents still in the building and make sure they're up and ready to be out by 10 AM.",
+        "When you leave, please complete your own **Self Check-Out** on the Housing Portal. That's how James will know you're out of the building."
+      ],
+      "check": {
+        "type": "pick",
+        "q": "When do room checks start?",
+        "fields": [
+          {
+            "label": "Day",
+            "options": [
+              "Monday, December 14",
+              "Tuesday, December 15",
+              "Wednesday, December 16",
+              "Thursday, December 17"
+            ],
+            "answer": "Tuesday, December 15"
+          },
+          {
+            "label": "Time",
+            "options": [
+              "7:00 AM",
+              "10:00 AM",
+              "1:00 PM",
+              "2:00 PM",
+              "6:00 PM"
+            ],
+            "answer": "1:00 PM"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Coming back in January",
+      "paras": [
+        "Please be back by **5 PM on Monday, January 5**, and text James when you arrive.",
+        "Some RAs will be asked to help with training for new RAs beginning the next day, **Tuesday, January 6**."
+      ],
+      "check": {
+        "q": "What do you do when you get back on January 5?",
+        "options": [
+          "Text James",
+          "Email the whole team",
+          "Sign in at the Main Desk binder",
+          "Post in the group chat"
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "tables": [
+    [
+      "Calysta",
+      "Giselle",
+      "Jazera",
+      "Max"
+    ],
+    [
+      "Hannah",
+      "James V.",
+      "Rem",
+      "Stephanie"
+    ],
+    [
+      "Henry",
+      "Jax",
+      "Mark",
+      "Michael"
+    ],
+    [
+      "Addy",
+      "Gabby",
+      "Keira",
+      "Tristan"
+    ]
+  ]
+}
