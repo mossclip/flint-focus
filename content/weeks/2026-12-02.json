@@ -3,38 +3,11 @@
   "label": "December 2 Team Meeting",
   "code": "Frosty Clipboard",
   "excused": [],
-  "preview": "2026-12-02-draft-q7m4",
   "screens": [
     {
       "title": "Welcome back",
       "paras": [
         "I hope everyone had a restful break. We're in the home stretch, and a lot is due soon. Here's what matters most this week:"
-      ],
-      "list": [
-        [
-          "Bulletin boards",
-          "Cleared, with the closing flyers up, by **Wednesday, December 2 at 8:30 PM**. The flyers are in the Resource Room now."
-        ],
-        [
-          "Door Knock #2",
-          "100% logged before Wednesday's meeting."
-        ],
-        [
-          "Spring schedule",
-          "Returning RAs, email yours by Friday, December 4 at 5 PM."
-        ],
-        [
-          "24-hour quiet hours",
-          "Start Tuesday, December 8 at 9 PM."
-        ],
-        [
-          "Evaluations",
-          "Meetings with James start Monday, December 7."
-        ],
-        [
-          "Spring bulletin board ideas",
-          "Due Friday, December 11 at 5 PM."
-        ]
       ],
       "after": [
         "Complete this Focus by 8:30 PM Wednesday. At the end you'll get a code to email to James."
@@ -48,7 +21,15 @@
           "Monday, January 5, when you're back"
         ],
         "answer": 1
-      }
+      },
+      "bullets": [
+        "Clear your bulletin boards and put up the closing flyers by **Wednesday, December 2 at 8:30 PM**. The flyers are in the Resource Room now.",
+        "Log 100% of Door Knock #2 before Wednesday's meeting.",
+        "Returning RAs, email James your spring schedule by Friday, December 4 at 5 PM.",
+        "24-hour quiet hours start Tuesday, December 8 at 9 PM.",
+        "Evaluation meetings with James start Monday, December 7.",
+        "Spring bulletin board ideas are due Friday, December 11 at 5 PM."
+      ]
     },
     {
       "title": "Evaluations for everyone",
@@ -167,9 +148,10 @@
       }
     },
     {
-      "title": "Two reminders for your residents",
+      "title": "Reminders for your residents",
       "paras": [
         "**Self Check-Out:** remind residents to complete Self Check-Out on the Housing Portal when they leave for break. Anyone not coming back in the spring also returns their key in an express check-out envelope at the Main Desk.",
+        "**Returning in the spring:** remind residents who are coming back to keep their SUID card and their room key.",
         "**Lazybones** is the only moving company allowed on residence hall floors, and the resident has to escort them the whole time. Other storage companies stay outside or in the lobby. RAs can't act as go-betweens with Lazybones or any other company."
       ],
       "check": {

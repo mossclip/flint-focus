@@ -257,3 +257,7 @@ canvas.fw { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-even
 @media (prefers-color-scheme: dark) { .asof-top { background: #3a3010; color: #ffe8a3; } }
 .photo { margin: 0 0 16px; }
 .photo img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+
+.bullets { margin: 0 0 1em; padding-left: 1.3em; }
+.bullets li { margin: .45em 0; padding-left: .2em; }
+.bullets li::marker { color: var(--orange); }

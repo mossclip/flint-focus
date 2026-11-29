@@ -104,6 +104,8 @@ def screen_html(i, total, s, wid):
         out.append(link)
     if s.get("quad"):
         out.append('<div class="quad">' + "".join(f'<div class="cell"><p class="cell-h">{e(a)}</p><p>{e(b)}</p></div>' for a, b in s["quad"]) + "</div>")
+    if s.get("bullets"):   # plain bulleted list, **bold** allowed
+        out.append('<ul class="bullets">' + "".join(f"<li>{fmt(b)}</li>" for b in s["bullets"]) + "</ul>")
     if s.get("list"):
         out.append('<dl class="items">' + "".join(f"<div><dt>{e(a)}</dt><dd>{fmt(b)}</dd></div>" for a, b in s["list"]) + "</dl>")
     for p in s.get("after", []):
