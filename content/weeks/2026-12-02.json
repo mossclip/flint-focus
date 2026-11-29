@@ -157,10 +157,16 @@
     },
     {
       "title": "Closing: bulletin boards by Friday, 5 PM",
+      "image": {
+        "src": "assets/img/closing-flyers-2026-12.jpg",
+        "alt": "A stack of Fall Closing 2026 flyers: residence halls close at 10 AM, December 16, 2026"
+      },
       "paras": [
-        "By **Friday, December 4 at 5 PM**, take down all bulletin board content and put up the closing information. That means **every board**: content boards and flyer boards, in corridors, lounges and public areas.",
-        "Please also remove titles and graphics. If your background and border are in pristine condition, they can stay up. If they're faded, torn or wrinkled, they need to come down.",
-        "The closing flyers will be in your mailboxes so you can get them up right away. James will do rounds at **5 PM on Friday** to check."
+        "By **Friday, December 4 at 5 PM**, every bulletin board on your floor should be cleared of all content and flyers, including titles and graphics. That means content boards and flyer boards, in corridors, lounges and public areas.",
+        "The closing information goes on **one board per floor**. Co-RAs, please decide together which board is the most visible on your floor and use that one. Every other board stays bare.",
+        "The closing flyers are on the **big table in the Resource Room**, all in one stack. Each set is **five different pages**, so make sure you take one of each: one set of five per floor. James recommends picking them up tonight so your residents can learn about closing and start preparing now.",
+        "Backgrounds and borders can stay up for next semester, but only if they're in perfect shape. If they're faded, torn or wrinkled, they need to come down.",
+        "James will do rounds at **5 PM on Friday** to check."
       ],
       "check": {
         "q": "Your border is a little faded but otherwise fine. What do you do?",
