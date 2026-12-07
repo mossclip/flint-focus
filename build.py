@@ -150,7 +150,7 @@ def screen_html(i, total, s, wid):
 
 def tables_screen(w):
     return {"title": "Your table this week",
-            "paras": ["Tables are numbered like this in the room. Find your name and take note of your table."],
+            "paras": [w.get("tables_note") or "Tables are numbered like this in the room. Find your name and take note of your table."],
             "quad": [[f"Table {i}", ", ".join(n + (" (excused this week)" if n in w.get("excused", []) else "") for n in t)] for i, t in enumerate(w["tables"], 1)],
             "after": ["Please come early and be ready to begin promptly at 8:30 PM."],
             "check": {"q": "When does the meeting begin?",

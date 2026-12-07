@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "label": "December 9 Team Meeting",
-  "code": "Quiet Lantern",
+  "code": "Snowy Pinecone",
   "excused": [
     "Addy"
   ],
@@ -24,14 +24,14 @@
         "Complete this Focus by 8:30 PM Wednesday. At the end you'll get a code to email to James."
       ],
       "check": {
-        "q": "When should you book your evaluation feedback meeting?",
+        "q": "When is this week's team meeting?",
         "options": [
-          "Wait for James to email you a time slot",
-          "Bring it up at Wednesday's team meeting",
-          "Now, while you're doing this Focus",
-          "After you come back in January"
+          "Thursday at 8:30 PM, after finals",
+          "Wednesday at 8:30 PM",
+          "Wednesday at 8:00 PM, as usual",
+          "There's no meeting during closing"
         ],
-        "answer": 2
+        "answer": 1
       }
     },
     {
@@ -54,7 +54,8 @@
     {
       "title": "Room checks: your assignments",
       "paras": [
-        "Room checks start **Tuesday, December 15 at 1 PM**. You'll check rooms in pairs, quietly, as they empty. On December 15, checks happen between 9 AM and 10 PM. On December 16, they start at 7 AM."
+        "Room checks start **Tuesday, December 15 at 1 PM**. You'll check rooms in pairs, quietly.",
+        "On **Wednesday, December 16**, starting at **7 AM**, you'll knock on doors only, to remind anyone still here to get out. We'll all meet at **10 AM** to begin final room checks of any rooms that weren't inspected the day before."
       ],
       "list": [
         [
@@ -128,7 +129,7 @@
       },
       "paras": [
         "You'll be going by the **Flint Closing Room Checks** sheet. Each pair has its own tab. (The names above are made up.)",
-        "James will be updating the sheet as rooms are ready to be inspected. When everyone in a room has checked out, the room turns **green**. After you inspect it, set Inspected and the room turns **gray**. A resident's name is crossed out once they've checked out.",
+        "James will be updating the sheet as rooms are ready to be inspected. When everyone in a room has checked out, the room turns **green**, meaning it's ready for you to inspect. After you inspect it, set Inspected and the room turns **gray**. A resident's name is crossed out once they've checked out.",
         "Use **IR Needed** and **Notes** for anything you find."
       ],
       "link": {
@@ -145,6 +146,27 @@
           "It's ready for you to inspect"
         ],
         "answer": 3
+      }
+    },
+    {
+      "title": "Bookmark the closing sheet",
+      "paras": [
+        "Everyone, whatever your closing role, please open the closing sheet now and bookmark it on your phone."
+      ],
+      "link": {
+        "href": "https://sumailsyr-my.sharepoint.com/:x:/r/personal/jabialek_syr_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCF293CE4-E4B0-4401-B028-5E9BDA87F73F%7D&action=view",
+        "text": "Open the closing sheet"
+      },
+      "check": {
+        "q": "Did you bookmark the closing sheet on your phone?",
+        "options": [
+          "Yes, I bookmarked it",
+          "Not yet"
+        ],
+        "answer": 0,
+        "feedback": {
+          "1": "Please bookmark it now, then come back and choose yes."
+        }
       }
     },
     {
@@ -168,30 +190,30 @@
     {
       "title": "Room checks: what to look for",
       "paras": [
-        "Always go in pairs, even if residents are there. Knock, knock again, and announce your name and role. If no one answers, announce that you're coming in.",
+        "Always go in pairs. Knock, knock again, and announce your name and role. If no one answers, announce that you're coming in.",
+        "If residents are still in the room, don't inspect it. Come back once they're gone.",
         "In each room, check that:"
       ],
       "after": [
         "Don't open wardrobes, drawers, closets or anyone's belongings. You can move a bed slightly to reach a plug.",
-        "If a fridge still has food and you'd rather not touch it, leave it plugged in and write it in Notes. Write missing screens in Notes too."
+        "If a fridge still has perishable food and you'd rather not touch it, leave it plugged in and write it in Notes. Write missing screens in Notes too."
       ],
       "check": {
-        "q": "What should a MicroFridge look like when you're done?",
+        "q": "You knock and residents are still in the room. What do you do?",
         "options": [
-          "Unplugged, with the door taped shut",
-          "Still running, so the food stays cold",
-          "Unplugged, empty, with the door open",
-          "Plugged in, with a note on the door"
+          "Inspect quickly while they finish packing",
+          "Ask them to step out so you can check",
+          "Mark it Inspected since they're there",
+          "Come back once they're gone"
         ],
-        "answer": 2
+        "answer": 3
       },
       "bullets": [
         "Electronics are unplugged.",
-        "The MicroFridge is unplugged and empty, with the door left open.",
+        "The MicroFridge is unplugged, with the door left open. Nonperishable things like soda can stay. Perishable food goes in the trash.",
         "Windows are closed and locked, and the screen is in place.",
-        "Curtains are open (closed on the ground floor).",
+        "Curtains are open (closed on the 1st floor).",
         "Trash is out, and anything that attracts bugs is tossed.",
-        "Holiday lights and decorations are down.",
         "Lights are off.",
         "The door is locked behind you."
       ]
@@ -201,7 +223,7 @@
       "paras": [
         "**Prohibited items:** confiscate them and file an IR.",
         "**Drugs or weapons:** don't touch them. Call DPS and James.",
-        "**Anything hanging on a sprinkler head:** take a photo, remove it if you can (if you can't, call Facilities), and file an IR.",
+        "**Anything hanging on a sprinkler head:** don't touch it. Take a photo and text it to James with the room number.",
         "**Valuables** left by a resident who has moved out completely (cash, cards, passport, license, phone, laptop): put them in a labeled envelope, log them, and bring them to James.",
         "Take photos that show where things were. Delete them from your phone once the IR is in. Set **IR Needed** to Yes on the sheet."
       ],
@@ -258,28 +280,22 @@
   ],
   "tables": [
     [
-      "Addy",
-      "Giselle",
+      "Mark + Hannah",
+      "Rem + Stephanie"
+    ],
+    [
+      "Giselle + Jax",
+      "Keira + Jazera"
+    ],
+    [
+      "Max + Gabby",
+      "Calysta + Henry"
+    ],
+    [
       "James V.",
-      "Jazera"
-    ],
-    [
-      "Calysta",
-      "Gabby",
-      "Jax",
-      "Stephanie"
-    ],
-    [
-      "Hannah",
-      "Henry",
-      "Max",
-      "Michael"
-    ],
-    [
-      "Keira",
-      "Mark",
-      "Rem",
-      "Tristan"
+      "Tristan + Michael"
     ]
-  ]
+  ],
+  "headline": "The Final Flint Focus of 2026",
+  "tables_note": "This week, sit with your closing pair. Tables are numbered like this in the room."
 }
