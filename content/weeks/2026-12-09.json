@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-09",
+  "label": "December 9 Team Meeting",
+  "code": "Quiet Lantern",
+  "excused": [
+    "Addy"
+  ],
+  "preview": "2026-12-09-draft-0a97",
+  "screens": [
+    {
+      "title": "Closing week",
+      "paras": [
+        "Closing is almost here. Here's what's in this week's Focus:"
+      ],
+      "bullets": [
+        "Spring schedules: if you haven't sent yours, please send it now.",
+        "Your room check assignment for closing.",
+        "The closing sheet, and how rooms turn green.",
+        "What to look for in each room.",
+        "A very brief team meeting **Wednesday at 8:30 PM**.",
+        "Book your evaluation feedback meeting with James **now**."
+      ],
+      "after": [
+        "Complete this Focus by 8:30 PM Wednesday. At the end you'll get a code to email to James."
+      ],
+      "check": {
+        "q": "When should you book your evaluation feedback meeting?",
+        "options": [
+          "Wait for James to email you a time slot",
+          "Bring it up at Wednesday's team meeting",
+          "Now, while you're doing this Focus",
+          "After you come back in January"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "title": "Spring schedules",
+      "paras": [
+        "This is a gentle reminder that the due date to share your spring schedule with James was last Friday. If you haven't done so already, please email James a screenshot of your schedule now.",
+        "If you've already talked to James about registration issues, it's okay to hold off. Thank you!"
+      ],
+      "check": {
+        "q": "You're returning, haven't sent your schedule, and have no registration issues. What now?",
+        "options": [
+          "Wait until you're back on January 5",
+          "Email James a screenshot now",
+          "Post it in the team group chat",
+          "Bring a printed copy on Wednesday"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "title": "Room checks: your assignments",
+      "paras": [
+        "Room checks start **Tuesday, December 15 at 1 PM**. You'll check rooms in pairs, quietly, as they empty. On December 15, checks happen between 9 AM and 10 PM. On December 16, they start at 7 AM."
+      ],
+      "list": [
+        [
+          "Mark + Hannah",
+          "1C and 2C High (153 to 198, 277 to 298)"
+        ],
+        [
+          "Rem + Stephanie",
+          "3C and 2C Low (353 to 398, 253 to 273)"
+        ],
+        [
+          "Giselle + Jax",
+          "1A (101 to 151)"
+        ],
+        [
+          "Keira + Jazera",
+          "2A (201 to 251)"
+        ],
+        [
+          "Max + Gabby",
+          "3A (301 to 351)"
+        ],
+        [
+          "Calysta + Henry",
+          "4A (401 to 451)"
+        ],
+        [
+          "Addy + James V.",
+          "4C (453 to 498)"
+        ],
+        [
+          "Tristan + Michael",
+          "floaters, helping wherever they're needed"
+        ]
+      ],
+      "after": [
+        "**Update:** James is now aiming to release everyone by **1 PM on Wednesday, December 16** at the latest (last week's Focus said 2 PM). Getting most rooms done on the 15th is how we get there."
+      ],
+      "check": {
+        "type": "pick",
+        "q": "When is James aiming to release everyone?",
+        "fields": [
+          {
+            "label": "Day",
+            "options": [
+              "Tuesday, December 15",
+              "Wednesday, December 16",
+              "Thursday, December 17",
+              "Friday, December 18"
+            ],
+            "answer": "Wednesday, December 16"
+          },
+          {
+            "label": "Time",
+            "options": [
+              "10:00 AM",
+              "1:00 PM",
+              "2:00 PM",
+              "6:00 PM"
+            ],
+            "answer": "1:00 PM"
+          }
+        ]
+      }
+    },
+    {
+      "title": "The closing sheet",
+      "image": {
+        "src": "assets/img/closing-sheet-demo-2026-12.png",
+        "alt": "A sample of the closing sheet with made-up names. Rooms 203 and 206 are green, rooms 201, 202 and 205 are gray, and checked-out names are crossed out."
+      },
+      "paras": [
+        "You'll be going by the **Flint Closing Room Checks** sheet. Each pair has its own tab. (The names above are made up.)",
+        "James will be updating the sheet as rooms are ready to be inspected. When everyone in a room has checked out, the room turns **green**. After you inspect it, set Inspected and the room turns **gray**. A resident's name is crossed out once they've checked out.",
+        "Use **IR Needed** and **Notes** for anything you find."
+      ],
+      "link": {
+        "href": "https://sumailsyr-my.sharepoint.com/:x:/r/personal/jabialek_syr_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCF293CE4-E4B0-4401-B028-5E9BDA87F73F%7D&action=view",
+        "text": "Open the closing sheet"
+      },
+      "link_last": true,
+      "check": {
+        "q": "What does a green room on the sheet mean?",
+        "options": [
+          "It already passed its inspection",
+          "Someone still lives there, so skip it",
+          "Facilities has a work order open for it",
+          "It's ready for you to inspect"
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "title": "Helping rooms turn green",
+      "paras": [
+        "Rooms turn green only when residents have checked out on the **Housing Portal** or emailed James, so please encourage your residents to do that when they leave.",
+        "If you know for sure a resident is gone but they aren't showing as checked out, please email James and he'll update them in the system.",
+        "If the roster shows two people in a room and one side looks cleared out, write that in the room's **Notes** so James can follow up on whether someone moved out unexpectedly."
+      ],
+      "check": {
+        "q": "You know a resident is gone, but the sheet doesn't show them checked out. What do you do?",
+        "options": [
+          "Mark the room Inspected and move along",
+          "Email James so he can update them",
+          "Text the resident and ask them to come back",
+          "Wait for the room to turn green on its own"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "title": "Room checks: what to look for",
+      "paras": [
+        "Always go in pairs, even if residents are there. Knock, knock again, and announce your name and role. If no one answers, announce that you're coming in.",
+        "In each room, check that:"
+      ],
+      "after": [
+        "Don't open wardrobes, drawers, closets or anyone's belongings. You can move a bed slightly to reach a plug.",
+        "If a fridge still has food and you'd rather not touch it, leave it plugged in and write it in Notes. Write missing screens in Notes too."
+      ],
+      "check": {
+        "q": "What should a MicroFridge look like when you're done?",
+        "options": [
+          "Unplugged, with the door taped shut",
+          "Still running, so the food stays cold",
+          "Unplugged, empty, with the door open",
+          "Plugged in, with a note on the door"
+        ],
+        "answer": 2
+      },
+      "bullets": [
+        "Electronics are unplugged.",
+        "The MicroFridge is unplugged and empty, with the door left open.",
+        "Windows are closed and locked, and the screen is in place.",
+        "Curtains are open (closed on the ground floor).",
+        "Trash is out, and anything that attracts bugs is tossed.",
+        "Holiday lights and decorations are down.",
+        "Lights are off.",
+        "The door is locked behind you."
+      ]
+    },
+    {
+      "title": "Room checks: IRs and valuables",
+      "paras": [
+        "**Prohibited items:** confiscate them and file an IR.",
+        "**Drugs or weapons:** don't touch them. Call DPS and James.",
+        "**Anything hanging on a sprinkler head:** take a photo, remove it if you can (if you can't, call Facilities), and file an IR.",
+        "**Valuables** left by a resident who has moved out completely (cash, cards, passport, license, phone, laptop): put them in a labeled envelope, log them, and bring them to James.",
+        "Take photos that show where things were. Delete them from your phone once the IR is in. Set **IR Needed** to Yes on the sheet."
+      ],
+      "check": {
+        "q": "You find drugs in a room during a check. What do you do?",
+        "options": [
+          "Bag them up and bring them to James's office",
+          "Don't touch them, and call DPS and James",
+          "Throw them out and write it in Notes",
+          "Leave them and mention it in January"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "title": "Brief team meeting Wednesday",
+      "paras": [
+        "We'll have a very brief team meeting this **Wednesday at 8:30 PM** in the usual place. If we can start on time, we'll be done by 9:00 PM, because James knows you have finals and projects.",
+        "If you can't make it, please shoot James a text."
+      ],
+      "check": {
+        "q": "You can't make Wednesday's meeting. What do you do?",
+        "options": [
+          "Email the whole team about it",
+          "Text James",
+          "Ask your co-RA to cover for you",
+          "Nothing, since it's a short one"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "title": "Book your evaluation feedback meeting",
+      "paras": [
+        "Please book a 30-minute evaluation feedback meeting with James **now**, while you're doing this Focus.",
+        "Times are open from **Thursday, December 10** through **Tuesday, December 15**, in Flint 100H. Please be signed in to your syr.edu account when you book."
+      ],
+      "link": {
+        "href": "https://bookings.cloud.microsoft/bookwithme/user/6d1da4174835445b98267dda7b80dc90@syr.edu/meetingtype/XHPHfyLpdkGhS020jtHb6g2?bookingcode=0bd3d1ac-fbd3-4d6c-8aa9-42eacc488d9a&anonymous&ismsaljsauthenabled",
+        "text": "Book your evaluation meeting"
+      },
+      "check": {
+        "q": "Did you book your evaluation feedback meeting?",
+        "options": [
+          "Yes, I booked it",
+          "Not yet"
+        ],
+        "answer": 0,
+        "feedback": {
+          "1": "Please book it now, then come back and choose yes."
+        }
+      }
+    }
+  ],
+  "tables": [
+    [
+      "Addy",
+      "Giselle",
+      "James V.",
+      "Jazera"
+    ],
+    [
+      "Calysta",
+      "Gabby",
+      "Jax",
+      "Stephanie"
+    ],
+    [
+      "Hannah",
+      "Henry",
+      "Max",
+      "Michael"
+    ],
+    [
+      "Keira",
+      "Mark",
+      "Rem",
+      "Tristan"
+    ]
+  ]
+}
