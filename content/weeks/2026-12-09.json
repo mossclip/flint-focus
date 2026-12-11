@@ -51,10 +51,10 @@
       }
     },
     {
-      "title": "Room checks: your assignments",
+      "title": "Room checks: Tuesday assignments",
       "paras": [
-        "Room checks start **Tuesday, December 15 at 1 PM**. You'll check rooms in pairs, quietly.",
-        "On **Wednesday, December 16**, starting at **7 AM**, you'll knock on doors only, to remind anyone still here to get out. We'll all meet at **10 AM** to begin final room checks of any rooms that weren't inspected the day before."
+        "**Updated December 11:** the pairs changed, so please check yours again. The closing sheet has both days on its Assignments tab.",
+        "Room checks start **Tuesday, December 15 at 1 PM**. You'll check rooms in pairs, quietly."
       ],
       "list": [
         [
@@ -62,32 +62,28 @@
           "1C and 2C High (153 to 198, 277 to 298)"
         ],
         [
-          "Rem + Stephanie",
+          "Rem + Max",
           "3C and 2C Low (353 to 398, 253 to 273)"
         ],
         [
           "Giselle + Jax",
-          "1A (101 to 151)"
+          "1A and 3A Low (101 to 151, 301 to 329)"
+        ],
+        [
+          "Calysta + Henry",
+          "4A and 3A High (401 to 451, 330 to 351)"
         ],
         [
           "Keira + Jazera",
           "2A (201 to 251)"
         ],
         [
-          "Max + Gabby",
-          "3A (301 to 351)"
-        ],
-        [
-          "Calysta + Henry",
-          "4A (401 to 451)"
-        ],
-        [
           "Addy + James V.",
           "4C (453 to 498)"
         ],
         [
-          "Tristan + Michael",
-          "floaters, helping wherever they're needed"
+          "James",
+          "floater, helping wherever he's needed"
         ]
       ],
       "after": [
@@ -121,18 +117,68 @@
       }
     },
     {
+      "title": "Room checks: Wednesday assignments",
+      "paras": [
+        "On **Wednesday, December 16**, starting at **7 AM**, you'll knock on doors only, to remind anyone still here to get out. We'll all meet at **10 AM** to begin final room checks of any rooms that weren't inspected the day before."
+      ],
+      "list": [
+        [
+          "Mark + Hannah",
+          "1C and 2C High (153 to 198, 277 to 298)"
+        ],
+        [
+          "Rem + Stephanie",
+          "3C and 2C Low (353 to 398, 253 to 273)"
+        ],
+        [
+          "Giselle + Jax",
+          "1A (101 to 151)"
+        ],
+        [
+          "Keira + Jazera",
+          "2A (201 to 251)"
+        ],
+        [
+          "Max + Gabby",
+          "3A (301 to 351)"
+        ],
+        [
+          "Calysta + Henry",
+          "4A (401 to 451)"
+        ],
+        [
+          "Addy + James V.",
+          "4C (453 to 498)"
+        ],
+        [
+          "Michael + James",
+          "floaters, helping wherever they're needed"
+        ]
+      ],
+      "check": {
+        "q": "Who are the floaters on Wednesday?",
+        "options": [
+          "Max + Gabby",
+          "Michael + James",
+          "Rem + Stephanie",
+          "There are no floaters"
+        ],
+        "answer": 1
+      }
+    },
+    {
       "title": "The closing sheet",
       "image": {
         "src": "assets/img/closing-sheet-demo-2026-12.png",
         "alt": "A sample of the closing sheet with made-up names. Rooms 203 and 206 are green, rooms 201, 202 and 205 are gray, and checked-out names are crossed out."
       },
       "paras": [
-        "You'll be going by the **Flint Closing Room Checks** sheet. Each pair has its own tab. (The names above are made up.)",
+        "You'll be going by the **Flint Winter Closing Room Checks** sheet. Each pair has its own tab. (The names above are made up.)",
         "James will be updating the sheet as rooms are ready to be inspected. When everyone in a room has checked out, the room turns **green**, meaning it's ready for you to inspect. After you inspect it, set Inspected and the room turns **gray**. A resident's name is crossed out once they've checked out.",
         "Use **IR Needed** and **Notes** for anything you find."
       ],
       "link": {
-        "href": "https://sumailsyr-my.sharepoint.com/:x:/r/personal/jabialek_syr_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCF293CE4-E4B0-4401-B028-5E9BDA87F73F%7D&action=view",
+        "href": "https://sumailsyr-my.sharepoint.com/:x:/g/personal/jabialek_syr_edu/IQBTRCiJHwOwT7gM-1VB0Tk2AZtQlkO9fJYnC9w79GRryDk",
         "text": "Open the closing sheet"
       },
       "link_last": true,
@@ -153,7 +199,7 @@
         "Everyone, whatever your closing role, please open the closing sheet now and bookmark it on your phone."
       ],
       "link": {
-        "href": "https://sumailsyr-my.sharepoint.com/:x:/r/personal/jabialek_syr_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCF293CE4-E4B0-4401-B028-5E9BDA87F73F%7D&action=view",
+        "href": "https://sumailsyr-my.sharepoint.com/:x:/g/personal/jabialek_syr_edu/IQBTRCiJHwOwT7gM-1VB0Tk2AZtQlkO9fJYnC9w79GRryDk",
         "text": "Open the closing sheet"
       },
       "check": {
@@ -292,7 +338,7 @@
     ],
     [
       "James V.",
-      "Tristan + Michael"
+      "Michael"
     ]
   ],
   "headline": "The Final Flint Focus of 2026",
